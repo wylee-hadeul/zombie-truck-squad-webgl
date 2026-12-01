@@ -84,7 +84,7 @@ Mad,30,unit.Mad.breakthrough_30.desc,CHAIN_HP_004_SLOW.value,CHAIN_HP_004_SLOW.d
 Mad,50,unit.Mad.breakthrough_50.desc,CHAIN_HP_001_L50.value,,,,,,,,회복량&피해량 증가% (증분값)
 Mad,999,unit.Mad.awakening.desc,CHAIN_HP_001.params.max_targets+CHAIN_HP_005_AWK.params.max_targets,CHAIN_HP_001.value,,,,,,,,대상수(합산)/회복%
 # Hacker - SKILL_HACKER_SHIELD (보호막 부여)
-Hacker,0,unit.Hacker.skill.desc,CHAIN_HACKER_002.value,CHAIN_HACKER_002.duration,,,,,,,,보호막%/지속시간(초)
+Hacker,0,unit.Hacker.skill.desc,CHAIN_BQ_001.value,CHAIN_BQ_001.duration,,,,,,,,Q.E.D. 공격력 증가%/지속시간(초)
 Hacker,10,unit.Hacker.breakthrough_10.desc,CHAIN_HACKER_003_L10.value,,,,,,,,피해 감소%
 Hacker,30,unit.Hacker.breakthrough_30.desc,,,,,,,,,자가 보호막 (파라미터 없음)
 Hacker,50,unit.Hacker.breakthrough_50.desc,CHAIN_HACKER_002_L50.value,,,,,,,,보호막 추가% (증분값)

@@ -6,7 +6,7 @@ voiceId,trigger,clipKey,priority,waveNo,hpRate,countTh,windowSec,use,해설
 3,WaveMid,voice_wave_mid_2,2,8,0,0,0,1,waveNo 웨이브 시작 시 1회(패턴 랜덤)
 4,WaveLate,voice_wave_late_1,2,13,0,0,0,1,waveNo 웨이브 시작 시 1회(패턴 랜덤)
 4,WaveLate,voice_wave_late_2,2,13,0,0,0,1,waveNo 웨이브 시작 시 1회(패턴 랜덤)
-5,EnhanceRoulette,voice_enhance_roulette,1,0,0,0,0,1,강화 룰렛 등장
+5,EnhanceRoulette,voice_enhance_roulette,2,0,0,0,0,1,강화 룰렛 등장
 6,HeroDeath,voice_hero_death,3,0,0,0,0,1,영웅 사망 시
 7,HeroRevive,voice_hero_revive,3,0,0,0,0,1,영웅 부활 시
 8,TruckFirstHit,voice_truck_hit,3,0,0,0,0,1,트럭이 최초로 피해를 입을 때
