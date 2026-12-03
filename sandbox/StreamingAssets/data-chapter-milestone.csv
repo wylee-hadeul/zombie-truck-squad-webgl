@@ -5,3 +5,9 @@ count,reward_type,reward_amount
 8,gem,10000
 10,gem,10000
 12,enchantment_shard_blue,1000
+14,enchantment_shard_blue,1000
+16,enchantment_shard_red,1000
+18,enchantment_shard_green,1000
+20,gem,10000
+22,gem,10000
+24,enchantment_shard_blue,1000
