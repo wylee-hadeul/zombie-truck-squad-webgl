@@ -24,3 +24,4 @@ voiceId,trigger,clipKey,priority,waveNo,hpRate,countTh,windowSec,use,해설
 19,ZombieSwarm,voice_zombie_swarm_2,3,0,0,30,0,1,필드 생존 좀비가 countTh 이상 최초 도달 시(패턴 랜덤)
 20,MultiKill,voice_multi_kill,3,0,0,15,10000,1,windowSec 내에 좀비 countTh 마리 이상 처치 시
 0,RadioSwitch,voice_radio_switch,0,0,0,0,0,1,보이스가 교체될 때 사이에 끼워 넣는 무전 효과음(상황 트리거가 아님)
+21,GoldRushBossAppear,voice_goldrush_boss_appear,2,0,0,0,0,1,골드 러쉬 보스(금고) 등장 시 — 일반 보스 등장 대사 대신

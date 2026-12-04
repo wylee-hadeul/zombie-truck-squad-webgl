@@ -1,0 +1,42 @@
+reward_group,reward_type,amount,note
+CELL_GROWTH_BOX_1,growth_box,1,
+CELL_SUPPLY_BOX_1,supply_box,1,
+CELL_GEM_10,gem,10,
+CELL_TICKET_1,hero_ticket,1,
+CELL_ENERGY_10,energy,10,
+CELL_GOLD_200,gold,200,
+BOSS_LV1,boss_supply_box,1,보스 고정 보상 + 기본 보급 상자
+BOSS_LV1,basic_supply_box,1,
+BOSS_LV2,boss_supply_box,1,
+BOSS_LV2,basic_supply_box,1,
+BOSS_LV3,growth_box,1,
+BOSS_LV3,basic_supply_box,1,
+BOSS_LV4,hero_ticket,1,
+BOSS_LV4,basic_supply_box,1,
+BOSS_BASIC,basic_supply_box,1,
+MIS_DICE_1,dice,1,미션 보상
+MIS_DICE_2,dice,2,
+SHOP_FREE,dice,3,무료 주사위 보급
+SHOP_DICE_PACK,dice,3,주사위 꾸러미
+SHOP_DICE_PACK,gold,200,
+SHOP_DICE_PACK,gem,10,
+SHOP_DICE_PACK,energy,10,
+SHOP_DICE_PACK,hero_ticket,1,
+SHOP_SUPPLY_PACK,dice,5,보급 꾸러미
+SHOP_SUPPLY_PACK,gold,400,
+SHOP_SUPPLY_PACK,gem,20,
+SHOP_SUPPLY_PACK,energy,20,
+SHOP_SUPPLY_PACK,hero_ticket,2,
+SHOP_GROWTH_PACK,dice,8,성장 꾸러미
+SHOP_GROWTH_PACK,gold,600,
+SHOP_GROWTH_PACK,gem,30,
+SHOP_GROWTH_PACK,energy,30,
+SHOP_GROWTH_PACK,hero_ticket,3,
+SHOP_SPECIAL_PACK,dice,12,특별 꾸러미
+SHOP_SPECIAL_PACK,gold,1000,
+SHOP_SPECIAL_PACK,gem,50,
+SHOP_SPECIAL_PACK,energy,50,
+SHOP_SPECIAL_PACK,hero_ticket,5,
+EX_SUPPLY_BOX,supply_box,1,교환소
+EX_GROWTH_BOX,growth_box,1,
+EX_TICKET,hero_ticket,1,

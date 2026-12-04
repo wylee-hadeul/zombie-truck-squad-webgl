@@ -1,0 +1,18 @@
+key,value,note
+board_cols,6,보드 가로 칸 수
+board_rows,6,보드 세로 칸 수
+damage_per_pip,1,눈금 1당 1타 피해
+normal_cell_hits,1,일반 칸 도착 시 사격 횟수
+coin_per_damage,10,피해 1당 전투 코인
+boss_loop_hp_step,20,표에 없는 레벨의 최대 체력 증가량(레벨당)
+start_cell_hits,1,시작 칸에 정확히 멈췄을 때 사격 횟수
+start_cell_auto_roll,1,시작 칸에 정확히 멈추면 사격 후 주사위 소모 없이 한 번 더 굴림
+corner_cell_hits,1,꼭짓점 칸에 정확히 멈췄을 때 사격 횟수
+corner_cell_auto_roll,1,꼭짓점 칸에 정확히 멈추면 사격 후 주사위 소모 없이 한 번 더 굴림(다시 꼭짓점이면 이어서)
+shot_cell_hits,1,일반 사격 칸 사격 횟수
+piece_unit_code,Rico,말로 쓸 영웅 코드(data-ally)
+start_dice,0,새 회차 시작 시 지급하는 주사위 (debug_start_*는 이벤트 창 DBG 처음부터 전용)
+debug_start_dice,10,테스트용 시작 주사위
+debug_start_coin,80,테스트용 시작 코인
+board_swap_on_boss_kill,1,"보스 처치마다 좌우 줄 교체 → 상하 줄 교체(꼭짓점 제외), 이어서 보상 파도(0이면 끔)"
+boss_boost_max_level,5,item 표 boss_boost가 오르는 마지막 보스 레벨 (Lv.5 = 기본값의 140%)

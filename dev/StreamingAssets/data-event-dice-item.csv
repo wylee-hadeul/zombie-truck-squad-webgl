@@ -1,0 +1,15 @@
+item_type,name_key,short_name_key,grade,description_key,grant_type,box_id,boss_boost,note
+dice,event.dice.item.dice.name,event.dice.item.dice.name,1,event.dice.item.dice.desc,,,,"grade: 0 일반 / 1 좋음 / 2 최고 (칸 색과 반짝임 세기) / grant_type: 계정에 줄 게임 보상 id(gold·gem·energy·link_contract_normal·growth_ampul…). box_id: 상자 — 받으면 data-event-dice-box.csv의 그 상자를 열어 내용물 지급. boss_boost: 보스 레벨마다 칸 보상 수량 증가(만분율, Lv.2부터·boss_boost_max_level까지). 비면 이벤트 안 재화(dice·dice_coin) 또는 표시 전용"
+dice_coin,event.dice.item.dice_coin.name,event.dice.item.dice_coin.short,0,event.dice.item.dice_coin.desc,,,,
+gold,currency.lumen.name,currency.lumen.name,0,currency.lumen.desc,gold,,,
+gem,currency.quartz.name,currency.quartz.name,1,currency.quartz.desc,gem,,1000,
+energy,currency.energy.name,currency.energy.name,0,currency.energy.desc,energy,,1000,
+hero_ticket,currency.link_contract_normal.name,currency.link_contract_normal.name,2,currency.link_contract_normal.desc,link_contract_normal,,,
+growth_box,event.dice.item.growth_box.name,event.dice.item.growth_box.name,1,event.dice.item.growth_box.desc,,growth_box,,내용물 = data-event-dice-box.csv
+supply_box,event.dice.item.supply_box.name,event.dice.item.supply_box.name,1,event.dice.item.supply_box.desc,,supply_box,,내용물 = data-event-dice-box.csv
+boss_supply_box,event.dice.item.boss_supply_box.name,event.dice.item.boss_supply_box.name,2,event.dice.item.boss_supply_box.desc,,boss_supply_box,,내용물 = data-event-dice-box.csv
+basic_supply_box,event.dice.item.basic_supply_box.name,event.dice.item.basic_supply_box.name,0,event.dice.item.basic_supply_box.desc,,basic_supply_box,,내용물 = data-event-dice-box.csv
+cell_attack,event.dice.item.cell_attack.name,event.dice.item.cell_attack.short,0,event.dice.item.cell_attack.desc,,,,
+cell_start,event.dice.item.cell_start.name,event.dice.item.cell_start.short,0,event.dice.item.cell_start.desc,,,,
+cell_corner,event.dice.item.cell_corner.name,event.dice.item.cell_corner.short,0,event.dice.item.cell_corner.desc,,,,
+cell_shot,event.dice.item.cell_shot.name,event.dice.item.cell_shot.short,0,event.dice.item.cell_shot.desc,,,,

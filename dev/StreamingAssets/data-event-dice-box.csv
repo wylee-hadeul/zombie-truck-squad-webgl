@@ -1,0 +1,13 @@
+box_id,reward_type,min_amount,max_amount,chance,note
+supply_box,energy,10,10,10000,"보급 상자 (임시값 — 기획 미정). 행마다 따로 판정: chance 만분율(10000 = 항상), 수량은 min~max 무작위. 아무것도 안 나오면 첫 행 지급"
+supply_box,gem,20,20,10000,
+supply_box,dice,1,1,10000,주사위·주사위 코인도 넣을 수 있음(이벤트 안으로 지급)
+growth_box,growth_ampul,20,30,10000,성장 상자 (임시값)
+growth_box,mod_kit,5,10,10000,
+growth_box,dice,1,1,3000,
+boss_supply_box,gem,30,50,10000,보스 보급 상자 (임시값)
+boss_supply_box,link_contract_normal,1,1,10000,
+boss_supply_box,dice,1,2,10000,
+basic_supply_box,gold,2000,3000,10000,기본 보급 상자 (임시값)
+basic_supply_box,energy,10,10,10000,
+basic_supply_box,dice,1,1,5000,

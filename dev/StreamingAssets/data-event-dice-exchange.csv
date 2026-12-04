@@ -1,0 +1,4 @@
+item_id,name_key,coin_cost,limit,reward_group,sort,use,note
+supply_box,event.dice.item.supply_box.name,100,2,EX_SUPPLY_BOX,1,1,
+growth_box,event.dice.item.growth_box.name,250,1,EX_GROWTH_BOX,2,1,
+hero_ticket,currency.link_contract_normal.name,400,1,EX_TICKET,3,1,
