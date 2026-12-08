@@ -40,3 +40,12 @@ SHOP_SPECIAL_PACK,hero_ticket,5,
 EX_SUPPLY_BOX,supply_box,1,교환소
 EX_GROWTH_BOX,growth_box,1,
 EX_TICKET,hero_ticket,1,
+RANK_1,gem,1000,랭킹 보상 (data-event-dice-rank.csv)
+RANK_2,gem,750,
+RANK_3,gem,500,
+RANK_4,gem,300,
+RANK_5,gem,100,
+RANK_P10,gem,80,
+RANK_P30,gem,60,
+RANK_P60,gem,40,
+RANK_P100,gem,20,

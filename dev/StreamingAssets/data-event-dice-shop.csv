@@ -1,5 +1,5 @@
 product_id,name_key,price_type,price,iap_uid,limit,reward_group,sort,use,note
-free_dice,event.dice.shop.free_dice.name,free,0,,1,SHOP_FREE,1,1,price_type: free / gem(쿼츠 차감) / iap(실결제). iap는 iap_uid = Resources/shop.csv uid이고 가격은 shop.csv에서 정한다(price 칸은 안 씀)
+free_dice,event.dice.shop.free_dice.name,free,0,,1,SHOP_FREE,1,1,price_type: free / gem(보석 차감) / iap(실결제). iap는 iap_uid = Resources/shop.csv uid이고 가격은 shop.csv에서 정한다(price 칸은 안 씀)
 dice_pack,event.dice.shop.dice_pack.name,iap,0,dice_pack,3,SHOP_DICE_PACK,2,1,
 supply_pack,event.dice.shop.supply_pack.name,iap,0,dice_supply_pack,3,SHOP_SUPPLY_PACK,3,1,
 growth_pack,event.dice.shop.growth_pack.name,iap,0,dice_growth_pack,3,SHOP_GROWTH_PACK,4,1,
