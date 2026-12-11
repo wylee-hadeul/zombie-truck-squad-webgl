@@ -1,0 +1,20 @@
+key,value,memo
+base_speed_kmh,120,기본 주행 속도 (km/h)
+boost_speed_kmh,200,니트로·보스 돌파 속도 (km/h)
+slow_per_boss,1000,지붕 위 보스 1마리당 감속 (만분율, 1000=10%)
+slow_per_zombie,100,지붕 위 잡졸 1마리당 감속 (만분율, 100=1%)
+slow_max,1500,최대 감속 (만분율, 1500=15%)
+distance_multiplier,50000,주행 거리 배율 (만분율, 50000=속도계의 5배)
+nitro_charges,3,전투당 니트로 횟수 (재충전 없음)
+nitro_duration_ms,3000,니트로 지속 시간 (ms)
+knockdown_damage_taken,15000,니트로로 넘어진 보스가 받는 피해 배율 (만분율, 15000=1.5배)
+boss_rush_ms,2000,보스 처치 후 급가속 시간 (ms)
+wave_interval_ms,5000,일반 웨이브: 이 시간이 지나면 좀비가 남아 있어도 다음 웨이브 (ms)
+boss_every,5,N웨이브마다 보스 웨이브
+boss_card_rounds,1,보스 처치 후 강화 선택 라운드 수
+boss_card_picks,2,보스 처치 후 라운드당 선택 장수
+boss_card_options,4,보스 처치 후 라운드당 보여줄 카드 수
+spawn_batch,3,한 번에 뛰어오르는 좀비 수
+spawn_gap_ms,350,좀비 묶음 사이 간격 (ms)
+jump_ms,650,좀비가 도로에서 지붕으로 뛰어오르는 시간 (ms)
+world_speed_per_kmh,1000,화면 스크롤 속도 = km/h × 이 값 (만분율, 1000 = 120km/h에서 초당 12칸 — 12-11 로비 배경 수준으로 1.5배)
