@@ -516,7 +516,7 @@ CHAIN_BRC_002,SKILL_BASIC_RICO,2,EFF_VFX_ONLY,0,0,0,on_projectile_hit,ImpactPoin
 # SKILL_RICO_STRIKE - 초감각/발동타수 수치 정의 (condition=never — 실행 없음,Unit.cs와 스킬 설명이 참조),,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 CHAIN_RICO_SENSE,SKILL_RICO_STRIKE,0,EFF_BUFF_STAT,,,,instant,Self,none,0,10000,never,,,buff,,,,1,Rico,0,0,0,,,,,,,
 # SKILL_RICO_STRIKE - 기본: 게이지 3타 충전 → 강타 200%,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,
-CHAIN_RS_001,SKILL_RICO_STRIKE,1,EFF_PROJECTILE,2000000,0,0,instant,CurrentTarget,none,0,10000,always,percent_atk,executor_managed,projectile,,projectile_bullet_special,core_explosion,1,Rico,0,0,0,,,,,,,
+CHAIN_RS_001,SKILL_RICO_STRIKE,1,EFF_PROJECTILE,1000000,0,0,instant,CurrentTarget,none,0,10000,always,percent_atk,executor_managed,projectile,,projectile_bullet_special,core_explosion,1,Rico,0,0,0,,,,,,,
 CHAIN_RS_002,SKILL_RICO_STRIKE,2,EFF_VFX_ONLY,0,0,0,on_projectile_hit,ImpactPoint,none,0,10000,always,,center_once,,,hit_critical,,0,Rico,0,0,0,,,,,,,
 # SKILL_RICO_STRIKE - 각성: 강타 400%,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,
 CHAIN_RS_001_AWK,SKILL_RICO_STRIKE,1,EFF_PROJECTILE,1200000,0,0,instant,CurrentTarget,none,0,10000,always,percent_atk,,,,,core_explosion,1,Rico,0,0,1,,,,,,,

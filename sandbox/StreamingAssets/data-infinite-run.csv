@@ -17,7 +17,7 @@ boss_card_options,4,보스 처치 후 라운드당 보여줄 카드 수
 spawn_batch,3,한 번에 뛰어오르는 좀비 수
 spawn_gap_ms,350,좀비 묶음 사이 간격 (ms)
 jump_ms,650,좀비가 도로에서 지붕으로 뛰어오르는 시간 (ms)
-world_speed_per_kmh,1000,화면 스크롤 속도 = km/h × 이 값 (만분율, 1000 = 120km/h에서 초당 12칸 — 12-11 로비 배경 수준으로 1.5배)
+world_speed_per_kmh,1500,화면 스크롤 속도 = km/h × 이 값 (만분율, 1000 = 120km/h에서 초당 12칸 — 12-11 로비 배경 수준으로 1.5배)
 daily_free_entries,2,하루 무료 입장 (매일 00시 KST 회복)
 paid_entries_max,2,하루 추가 입장 구입 최대
 paid_entry_gem,100,추가 입장 1회 보석 가격 (임시)
