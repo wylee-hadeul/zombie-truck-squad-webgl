@@ -119,3 +119,5 @@ Speed,27,120,SPEED_RUSH_W1,player_exp,320,blueprint_random,154,0,0,0,60,5,2,4,eg
 Speed,28,120,SPEED_RUSH_W1,player_exp,330,blueprint_random,159,0,0,0,60,5,2,4,egacha_ticket,1,,
 Speed,29,120,SPEED_RUSH_W1,player_exp,340,blueprint_random,164,0,0,0,60,5,2,4,egacha_ticket,1,,
 Speed,30,120,SPEED_RUSH_W1,player_exp,350,blueprint_random,169,0,0,0,60,5,2,4,egacha_ticket,1,,
+
+InfiniteRun,1,4,INFINITE_RUN_W1,,,,,0,0,0,90,5,2,4,,,,

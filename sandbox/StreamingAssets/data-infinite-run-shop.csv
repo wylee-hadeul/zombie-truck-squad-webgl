@@ -1,0 +1,5 @@
+item_id,reward_type,reward_amount,price_type,price,daily_limit,memo
+atk_shard,ir_relic_atk_shard,1,gem,300,5,무한의 휘장 조각 (값 임시)
+hp_shard,ir_relic_hp_shard,1,gem,300,5,질주의 휘장 조각 (값 임시)
+atk_shard_x10,ir_relic_atk_shard,10,gem,2700,1,
+hp_shard_x10,ir_relic_hp_shard,10,gem,2700,1,

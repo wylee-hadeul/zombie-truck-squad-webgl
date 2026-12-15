@@ -1,0 +1,10 @@
+mission_id,name_key,step,mission_type,goal,reward_group,unlock_id,unlock_desc_key,sort,use,note
+attend,event.dice.mission.attend.name,1,attendance,1,MIS_DICE_1,,,1,1,goal은 누적 기준. 같은 mission_id의 행이 한 카드의 단계(받으면 같은 자리에 다음 목표 카드)
+attend,event.dice.mission.attend.name,2,attendance,2,MIS_DICE_1,,,1,1,
+kill,event.dice.mission.kill.name,1,monster_kill,10,MIS_DICE_1,,,2,1,
+kill,event.dice.mission.kill.name,2,monster_kill,30,MIS_DICE_1,,,2,1,
+roll,event.dice.mission.roll.name,1,dice_roll,3,MIS_DICE_2,,,3,1,
+roll,event.dice.mission.roll.name,2,dice_roll,6,MIS_DICE_2,,,3,1,
+roll,event.dice.mission.roll.name,3,dice_roll,10,MIS_DICE_2,,,3,1,
+goldrush,event.dice.mission.goldrush.name,1,dungeon_clear_Gold,1,MIS_DICE_2,contents_tab,event.dice.mission.goldrush.unlock,4,1,unlock_id가 있으면 잠김
+goldrush,event.dice.mission.goldrush.name,2,dungeon_clear_Gold,3,MIS_DICE_2,contents_tab,event.dice.mission.goldrush.unlock,4,1,

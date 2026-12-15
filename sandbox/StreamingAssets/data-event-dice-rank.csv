@@ -1,0 +1,10 @@
+tier_id,rank_type,rank_from,rank_to,reward_group,sort,use,note
+rank_1,place,1,1,RANK_1,1,1,"rank_type: place = 순위 rank_from~rank_to위 / percent = 상위 퍼센트(만분율 100 = 1%), rank_from 초과 ~ rank_to 이하. 위(sort 순)에서부터 처음 맞는 구간 하나만 받는다. 보상은 data-event-dice-reward.csv의 reward_group"
+rank_2,place,2,3,RANK_2,2,1,
+rank_3,place,4,10,RANK_3,3,1,
+rank_4,place,11,50,RANK_4,4,1,
+rank_5,place,51,100,RANK_5,5,1,
+rank_p10,percent,0,1000,RANK_P10,6,1,"100위 밖: 상위 10% (순위 구간을 먼저 보고, 안 맞으면 퍼센트 구간)"
+rank_p30,percent,1000,3000,RANK_P30,7,1,상위 10~30%
+rank_p60,percent,3000,6000,RANK_P60,8,1,상위 30~60%
+rank_p100,percent,6000,10000,RANK_P100,9,1,"상위 60~100% (기록이 있는 모든 참가자가 받음)"
