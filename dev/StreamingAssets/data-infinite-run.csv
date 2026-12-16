@@ -17,4 +17,12 @@ boss_card_options,4,보스 처치 후 라운드당 보여줄 카드 수
 spawn_batch,3,한 번에 뛰어오르는 좀비 수
 spawn_gap_ms,350,좀비 묶음 사이 간격 (ms)
 jump_ms,650,좀비가 도로에서 지붕으로 뛰어오르는 시간 (ms)
-world_speed_per_kmh,1000,화면 스크롤 속도 = km/h × 이 값 (만분율, 1000 = 120km/h에서 초당 12칸 — 12-11 로비 배경 수준으로 1.5배)
+world_speed_per_kmh,1500,화면 스크롤 속도 = km/h × 이 값 (만분율, 1000 = 120km/h에서 초당 12칸 — 12-11 로비 배경 수준으로 1.5배)
+daily_free_entries,2,하루 무료 입장 (매일 00시 KST 회복)
+paid_entries_max,2,하루 추가 입장 구입 최대
+paid_entry_gem,100,추가 입장 1회 보석 가격 (임시)
+season_lock_end_hour,12,월요일 00시~이 시각(KST)까지 집계·검증으로 참여 제한, 이 시각에 보상
+pass_anchor,20261207,패스 주기 기준 월요일 (yyyyMMdd, KST)
+pass_cycle_weeks,2,패스·누적 거리 초기화 주기 (주)
+relic_max_level,10,전용 유물 최대 레벨 (임시)
+pass_price_cash,100,무한 질주 패스(유료 줄) 가격 — 캐시 (기획 시안 100)

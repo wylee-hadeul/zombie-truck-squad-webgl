@@ -1,0 +1,16 @@
+tier_type,from,to,reward1_type,reward1_amount,reward2_type,reward2_amount,reward3_type,reward3_amount,memo
+rank,1,1,gem,6000,ir_relic_atk_shard,40,ir_relic_hp_shard,4,rank=순위 / pct=1~10위 제외 상위 % 구간. 값 임시
+rank,2,2,gem,5000,ir_relic_atk_shard,30,ir_relic_hp_shard,3,
+rank,3,3,gem,4000,ir_relic_atk_shard,25,ir_relic_hp_shard,3,
+rank,4,4,gem,3600,ir_relic_atk_shard,22,ir_relic_hp_shard,3,
+rank,5,5,gem,3400,ir_relic_atk_shard,20,ir_relic_hp_shard,2,
+rank,6,6,gem,3200,ir_relic_atk_shard,18,ir_relic_hp_shard,2,
+rank,7,7,gem,3000,ir_relic_atk_shard,16,ir_relic_hp_shard,2,
+rank,8,8,gem,2800,ir_relic_atk_shard,14,ir_relic_hp_shard,2,
+rank,9,9,gem,2600,ir_relic_atk_shard,13,ir_relic_hp_shard,2,
+rank,10,10,gem,2400,ir_relic_atk_shard,12,ir_relic_hp_shard,2,
+pct,0,20,gem,2000,ir_relic_atk_shard,10,ir_relic_hp_shard,1,
+pct,21,40,gem,1500,ir_relic_atk_shard,6,ir_relic_hp_shard,1,
+pct,41,60,gem,1000,ir_relic_atk_shard,4,ir_relic_hp_shard,0,
+pct,61,80,gem,700,ir_relic_atk_shard,2,ir_relic_hp_shard,0,
+pct,81,100,gem,500,ir_relic_atk_shard,1,ir_relic_hp_shard,0,

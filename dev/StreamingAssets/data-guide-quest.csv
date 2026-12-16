@@ -12,5 +12,3 @@ guide_010,1,stage_clear,4,1,guide.quest.stage_clear,state,artifact_decoder,10,hi
 guide_011,1,artifact_summon,,10,guide.quest.artifact_summon,action,lumen,5000,open,artifact_summon,유물 소환 10회
 guide_012,1,hero_enhance,,3,guide.quest.hero_enhance,action,lumen,5300,open,hero,영웅 강화 3회
 guide_013,1,stage_clear,5,1,guide.quest.stage_clear,state,gem,100,highlight,lobby_play,1-5 스테이지 클리어
-guide_014,1,hero_summon,,10,guide.quest.hero_summon,action,lumen,5700,open,hero_summon,영웅 소환 10회
-guide_015,1,party_member_count,,4,guide.quest.party_member_count,state,lumen,6000,open,party,파티에 영웅 4명 배치

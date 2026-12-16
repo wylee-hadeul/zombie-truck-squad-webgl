@@ -1,0 +1,6 @@
+product_id,name_key,price_type,price,limit,reward_group,sort,use,note
+entry_ticket,infinite_run.shop.entry_ticket,cash,10,1,IR_SHOP_ENTRY,1,1,price_type: cash(캐시) / gem(보석) / free(무료). limit = 시즌(매주 월요일 00시) 구매 횟수. 상품 내용은 data-infinite-run-shop-reward.csv. 값 임시
+pack1,infinite_run.shop.pack1,cash,100,3,IR_SHOP_PACK1,2,1,
+pack2,infinite_run.shop.pack2,cash,100,3,IR_SHOP_PACK2,3,1,
+pack3,infinite_run.shop.pack3,cash,100,3,IR_SHOP_PACK3,4,1,
+pack4,infinite_run.shop.pack4,cash,100,3,IR_SHOP_PACK4,5,1,
