@@ -682,3 +682,5 @@ CHAIN_BQ_EXT_B,SKILL_BLAKE_QED,2,EFF_BUFF_STAT,0,20000,0,instant,AreaAlly,circle
 CHAIN_BQ_EXT_C,SKILL_BLAKE_QED,3,EFF_BUFF_STAT,0,20000,0,instant,AreaAlly,circle,0,10000,always,,on_each_target,buff,ENH_BLAKE_EXTEND,,,1,Hacker,0,0,0,,,,,,,ENH_BLAKE_ACCEL
 CHAIN_BQ_EXT_D,SKILL_BLAKE_QED,4,EFF_BUFF_STAT,0,20000,0,instant,AreaAlly,circle,0,10000,always,,on_each_target,buff,ENH_BLAKE_EXTEND,,,1,Hacker,0,0,0,,,,,,,ENH_BLAKE_WEAKNESS
 CHAIN_BQ_EXT_E,SKILL_BLAKE_QED,5,EFF_SHIELD,0,20000,0,instant,AreaAlly,circle,0,10000,always,percent_atk,on_each_target,defense,ENH_BLAKE_EXTEND,,,1,Hacker,0,0,0,,,,,,,ENH_BLAKE_WARD
+CHAIN_FS_PROMO_EXECUTE,SKILL_FLASH_SLASH,1,EFF_INSTANT_KILL,0,0,0,instant,Self,none,0,10000,always,,,strike,,,,1,Samurai,0,0,0,,,,,,,
+CHAIN_HS_PROMO_GAUGE,SKILL_HUMA_SPIN,9,EFF_SKILL_GAUGE_ON_KILL,500000,0,0,instant,Self,none,0,10000,always,,,buff,,,,1,Huma,0,0,0,,,,,,,
