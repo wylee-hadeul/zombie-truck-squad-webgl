@@ -1,0 +1,6 @@
+tier_id,rank_type,rank_from,rank_to,reward_group,sort,use,note
+rank_p20,percent,0,2000,RANK_P20,1,1,"rank_type: place = 순위 rank_from~rank_to위 / percent = 상위 퍼센트(만분율), rank_from 초과 ~ rank_to 이하. 주사위 랭킹 표와 같은 형식"
+rank_p40,percent,2000,4000,RANK_P40,2,1,
+rank_p60,percent,4000,6000,RANK_P60,3,1,
+rank_p80,percent,6000,8000,RANK_P80,4,1,
+rank_p100,percent,8000,10000,RANK_P100,5,1,

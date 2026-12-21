@@ -1,0 +1,13 @@
+mission_id,name_key,name,step,mission_type,goal,reward_group,reset,unlock_id,unlock_desc_key,unlock_desc,sort,use,note
+daily_attend,event.treasure.mission.daily_attend.name,출석 체크,1,attendance,1,MIS_PICK_1,daily,,,,1,1,reset=daily: 매일 0시(KST)에 진행·수령이 초기화. 비우면 회차 누적
+daily_dig,event.treasure.mission.dig.name,곡괭이 사용,1,pick_use,5,MIS_PICK_1,daily,,,,2,1,
+daily_kill,event.treasure.mission.kill.name,몬스터 처치,1,monster_kill,50,MIS_PICK_1,daily,,,,3,1,
+attend,event.treasure.mission.attend.name,이벤트 출석,1,attendance,1,MIS_PICK_1,,,,,11,1,goal은 누적 기준. 같은 mission_id의 행이 한 카드의 단계
+attend,event.treasure.mission.attend.name,이벤트 출석,2,attendance,2,MIS_PICK_1,,,,,11,1,
+kill,event.treasure.mission.kill.name,몬스터 처치,1,monster_kill,10,MIS_PICK_1,,,,,12,1,
+kill,event.treasure.mission.kill.name,몬스터 처치,2,monster_kill,30,MIS_PICK_1,,,,,12,1,
+dig,event.treasure.mission.dig.name,곡괭이 사용,1,pick_use,3,MIS_PICK_2,,,,,13,1,
+dig,event.treasure.mission.dig.name,곡괭이 사용,2,pick_use,6,MIS_PICK_2,,,,,13,1,
+dig,event.treasure.mission.dig.name,곡괭이 사용,3,pick_use,10,MIS_PICK_2,,,,,13,1,
+goldrush,event.treasure.mission.goldrush.name,골드 러시 클리어,1,dungeon_clear_Gold,1,MIS_PICK_2,,contents_tab,event.treasure.mission.goldrush.unlock,메인 1-8 클리어 후 콘텐츠에서 해금,14,1,unlock_id가 있으면 잠김 (주사위 이벤트와 같은 값)
+goldrush,event.treasure.mission.goldrush.name,골드 러시 클리어,2,dungeon_clear_Gold,3,MIS_PICK_2,,contents_tab,event.treasure.mission.goldrush.unlock,메인 1-8 클리어 후 콘텐츠에서 해금,14,1,

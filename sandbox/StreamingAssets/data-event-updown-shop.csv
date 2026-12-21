@@ -1,0 +1,6 @@
+product_id,name_key,name,price_type,price,iap_uid,limit,reward_group,sort,use,note
+free_ticket,event.updown.shop.free_ticket.name,무료 티켓 보급,free,0,,1,SHOP_FREE,1,1,price_type: free / gem / iap. iap_uid는 Resources/shop.csv uid (아직 등록 전 — 임시 이름)
+ticket_pack,event.updown.shop.ticket_pack.name,티켓 꾸러미,iap,0,updown_ticket_pack,3,SHOP_TICKET_PACK,2,1,
+supply_pack,event.updown.shop.supply_pack.name,보급 꾸러미,iap,0,updown_supply_pack,3,SHOP_SUPPLY_PACK,3,1,
+growth_pack,event.updown.shop.growth_pack.name,성장 꾸러미,iap,0,updown_growth_pack,3,SHOP_GROWTH_PACK,4,1,
+special_pack,event.updown.shop.special_pack.name,특별 꾸러미,iap,0,updown_special_pack,3,SHOP_SPECIAL_PACK,5,1,

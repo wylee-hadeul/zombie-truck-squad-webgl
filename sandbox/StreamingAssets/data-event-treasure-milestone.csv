@@ -1,0 +1,22 @@
+zone,reward_group,reward_kind,every,to_zone,use,note
+5,ZONE_005,fixed,,,1,"fixed: 정확히 그 구역에 도달하면 지급 (구역 × 5 쿼츠, 프로토타입 값). 한 구역에 맞는 행이 여러 개면 모두 지급"
+10,ZONE_010,fixed,,,1,
+15,ZONE_015,fixed,,,1,
+20,ZONE_020,fixed,,,1,
+25,ZONE_025,fixed,,,1,
+30,ZONE_030,fixed,,,1,
+35,ZONE_035,fixed,,,1,
+40,ZONE_040,fixed,,,1,
+45,ZONE_045,fixed,,,1,
+50,ZONE_050,fixed,,,1,
+55,ZONE_055,fixed,,,1,
+60,ZONE_060,fixed,,,1,
+65,ZONE_065,fixed,,,1,
+70,ZONE_070,fixed,,,1,
+75,ZONE_075,fixed,,,1,
+80,ZONE_080,fixed,,,1,
+85,ZONE_085,fixed,,,1,
+90,ZONE_090,fixed,,,1,
+95,ZONE_095,fixed,,,1,
+100,ZONE_100,fixed,,,1,
+101,ZONE_REPEAT,repeat,1,,1,"repeat: zone부터 every 구역마다 지급 (every 비우면 1 = 매 구역), to_zone 구역까지 (비우면 끝없음)"

@@ -1,0 +1,20 @@
+key,value,note
+board_cols,6,보물판 가로 칸 수
+board_rows,6,보물판 세로 칸 수
+pick_per_hit,1,타격 1번에 쓰는 곡괭이 수
+reinforced_hits,2,강화 벽돌(금색 테두리)을 여는 데 필요한 타격 수 (폭탄 타격 포함)
+reinforced_reward_multiplier,3,강화 벽돌 칸의 보상 배수 (board 표 amount × 이 값)
+chest_grade_max,5,상자 최고 등급 (grade 표의 마지막 등급)
+milestone_repeat_from,101,이 구역부터는 구역마다 반복 보상 (milestone 표의 reward_kind = repeat 행)
+rank_list_max,100,랭킹 창에 보여 줄 최대 순위
+start_picks,24,새 회차 시작 곡괭이 (임시값 — 기획 미정)
+start_tokens,0,새 회차 시작 탐험 증표
+progress_max_per_call,1000,게임이 보내는 미션 진행(몬스터 처치 등)의 한 번 최대치 (서버 검증)
+debug_start_picks,24,테스트용 시작 곡괭이
+debug_start_tokens,0,테스트용 시작 탐험 증표
+period_start_day,1,[기간] 매주 시작 요일 (1 월 2 화 3 수 4 목 5 금 6 토 7 일 / 한국 시간) — 아래 period_* 는 서버(zts-ops 주간 이벤트)에 회차가 없을 때 기기 계산 회차(디버그 '주간' 또는 치트 시계로 서버 회차를 지난 경우)에 쓰임. 실제 라이브 기간은 zts-ops 에서 정한 값이 우선
+period_start_hour,0,[기간] 시작 시각 (0~23시 / 한국 시간)
+period_play_hours,120,[기간] 시작부터 플레이 마감까지 시간 (120 = 5일: 월 0시 → 토 0시). 최대 168
+period_grace_hours,48,[기간] 플레이 마감 뒤 보상 받기·교환만 되는 시간 (48 = 2일). 플레이+보상 합계는 168(1주)을 넘지 못함
+test_play_hours,48,[디버그] 기간 '진행'을 누른 때부터 플레이 마감까지 시간
+test_grace_hours,48,[디버그] '진행'은 플레이 마감 뒤 / '종료'는 누른 때부터 보상 기간이 끝날 때까지 시간

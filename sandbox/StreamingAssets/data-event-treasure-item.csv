@@ -1,0 +1,10 @@
+item_type,name_key,name,short_name_key,grade,description_key,description,grant_type,box_id,note
+pickaxe,event.treasure.item.pickaxe.name,곡괭이,event.treasure.item.pickaxe.name,1,event.treasure.item.pickaxe.desc,보물판의 칸을 발굴합니다. 한 번 칠 때 1개를 씁니다.,,,grade: 0 일반 / 1 좋음 / 2 최고. grant_type: 계정에 줄 게임 보상 id(비우면 이벤트 안에서만 쓰는 재화). box_id: 주사위 이벤트의 상자 표(data-event-dice-box.csv)와 같은 id
+token,event.treasure.item.token.name,탐험 증표,event.treasure.item.token.name,1,event.treasure.item.token.desc,보물판에서 발굴합니다. 교환소에서 보상으로 바꿉니다.,,,
+gold,currency.lumen.name,루멘,currency.lumen.name,0,currency.lumen.desc,,gold,,기존 재화는 게임의 현지화 키를 그대로 쓴다
+gem,currency.quartz.name,쿼츠,currency.quartz.name,1,currency.quartz.desc,,gem,,
+energy,currency.energy.name,에너지,currency.energy.name,0,currency.energy.desc,,energy,,
+hero_ticket,currency.link_contract_normal.name,영웅 소환권,currency.link_contract_normal.name,2,currency.link_contract_normal.desc,,link_contract_normal,,
+supply_box,event.treasure.item.supply_box.name,보급 상자,event.treasure.item.supply_box.name,1,event.treasure.item.supply_box.desc,,,supply_box,내용물 표는 미정 (주사위 상자 표 공유 여부 확인 필요)
+growth_box,event.treasure.item.growth_box.name,성장 상자,event.treasure.item.growth_box.name,1,event.treasure.item.growth_box.desc,,,growth_box,
+cell_bomb,event.treasure.item.cell_bomb.name,폭탄,event.treasure.item.cell_bomb.name,0,event.treasure.item.cell_bomb.desc,누르면 곡괭이 소모 없이 가로·세로 줄을 한 번씩 칩니다.,,,칸 안내용

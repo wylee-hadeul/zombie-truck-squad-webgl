@@ -1,0 +1,11 @@
+chest_id,from_grade,chance,note
+small,1,7000,chance = 그 등급에서 한 단계 오를 확률(만분율). 최고 등급이면 항상 유지
+small,2,4500,
+medium,1,4300,
+medium,2,5200,
+medium,3,5200,
+medium,4,8300,
+large,1,4300,
+large,2,5200,
+large,3,5200,
+large,4,8300,
