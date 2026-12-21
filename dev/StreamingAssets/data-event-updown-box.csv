@@ -1,0 +1,5 @@
+box_id,reward_type,min_amount,max_amount,chance,note
+supply_box,energy,10,10,10000,"보급 상자 (임시값 — 보물 찾기와 같은 값). 받으면 바로 열어 계정에 지급. 행마다 따로 판정: chance 만분율, 수량은 min~max 무작위. 아무것도 안 나오면 첫 행 지급"
+supply_box,gem,20,20,10000,
+growth_box,growth_ampul,20,30,10000,성장 상자 (임시값)
+growth_box,mod_kit,5,10,10000,

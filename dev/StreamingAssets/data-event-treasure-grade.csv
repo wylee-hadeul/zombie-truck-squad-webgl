@@ -1,0 +1,6 @@
+grade,name_key,name,note
+1,event.treasure.grade.1,일반,상자 등급. 강화에 성공하면 한 단계씩 오른다
+2,event.treasure.grade.2,고급,
+3,event.treasure.grade.3,희귀,
+4,event.treasure.grade.4,영웅,
+5,event.treasure.grade.5,전설,

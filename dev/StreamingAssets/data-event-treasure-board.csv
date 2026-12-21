@@ -1,0 +1,12 @@
+profile_id,from_zone,cell_kind,reward_type,amount,count,reinforced,chest_id,use,note
+1,1,bomb,,0,1,0,,1,from_zone 구역부터 다음 profile 전까지 적용. 칸 수(count)만 정하고 위치는 무작위. cell_kind: reward / bomb / chest
+1,1,reward,gold,20,6,0,,1,
+1,1,reward,gold,40,5,0,,1,
+1,1,reward,gold,20,1,1,,1,reinforced = 1: 강화 벽돌. 두 번 쳐야 열리고 보상은 amount × reinforced_reward_multiplier
+1,1,reward,gold,40,1,1,,1,
+1,1,reward,gem,10,2,0,,1,
+1,1,reward,pickaxe,1,1,0,,1,
+1,1,reward,token,1,2,0,,1,탐험 증표
+1,1,chest,,0,1,0,small,1,chest 행: 구역마다 이 중 하나가 나온다. count = 뽑힐 비중
+1,1,chest,,0,1,0,medium,1,
+1,1,chest,,0,1,0,large,1,

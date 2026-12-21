@@ -1,0 +1,4 @@
+from_correct,cards,wrong_coin,correct_coin,bonus1,bonus2,bonus3,note
+0,5,10,40,40,20,,"라운드 시작 때 정답 수가 from_correct 이상인 마지막 행을 씀. cards = 숫자 카드 수(1~cards, 한 줄 5장·최대 15). 오답마다 wrong_coin, 정답에 correct_coin + bonusN(N번째 선택에 맞힘, 비우면 0)"
+3,10,20,60,60,30,,4~11라운드
+11,15,20,80,80,40,20,12라운드부터

@@ -1,0 +1,6 @@
+product_id,name_key,name,price_type,price,iap_uid,limit,reward_group,sort,use,note
+free_pick,event.treasure.shop.free_pick.name,무료 곡괭이 보급,free,0,,1,SHOP_FREE,1,1,price_type: free / gem / iap. iap_uid는 Resources/shop.csv uid (아직 등록 전 — 임시 이름)
+pick_pack,event.treasure.shop.pick_pack.name,곡괭이 꾸러미,iap,0,treasure_pick_pack,3,SHOP_PICK_PACK,2,1,
+supply_pack,event.treasure.shop.supply_pack.name,보급 꾸러미,iap,0,treasure_supply_pack,3,SHOP_SUPPLY_PACK,3,1,
+growth_pack,event.treasure.shop.growth_pack.name,성장 꾸러미,iap,0,treasure_growth_pack,3,SHOP_GROWTH_PACK,4,1,
+special_pack,event.treasure.shop.special_pack.name,특별 꾸러미,iap,0,treasure_special_pack,3,SHOP_SPECIAL_PACK,5,1,

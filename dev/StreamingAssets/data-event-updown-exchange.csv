@@ -1,0 +1,5 @@
+item_id,name_key,name,coin_cost,limit,reward_group,sort,use,note
+energy,currency.energy.name,에너지,100,5,EX_ENERGY,1,1,coin_cost = 필요한 업다운 코인. 교환 유예 기간에도 교환 가능
+supply_box,event.updown.item.supply_box.name,보급 상자,300,3,EX_SUPPLY_BOX,2,1,
+growth_box,event.updown.item.growth_box.name,성장 상자,600,2,EX_GROWTH_BOX,3,1,
+hero_ticket,currency.link_contract_normal.name,영웅 소환권,1000,1,EX_HERO_TICKET,4,1,

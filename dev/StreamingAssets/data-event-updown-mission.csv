@@ -1,0 +1,14 @@
+mission_id,name_key,name,step,mission_type,goal,reward_group,reset,unlock_id,unlock_desc_key,unlock_desc,sort,use,note
+daily_attend,event.updown.mission.daily_attend.name,출석 체크,1,attendance,1,MIS_TICKET_1,daily,,,,1,1,"reset=daily: 매일 0시(KST)에 진행·수령이 초기화. 비우면 회차 누적. mission_type: attendance / ticket_use / correct (서버가 셈), monster_kill / dungeon_clear_* (게임이 보고)"
+daily_ticket,event.updown.mission.ticket.name,티켓 사용,1,ticket_use,5,MIS_TICKET_1,daily,,,,2,1,
+daily_correct,event.updown.mission.correct.name,정답 맞히기,1,correct,3,MIS_TICKET_2,daily,,,,3,1,
+attend,event.updown.mission.attend.name,이벤트 출석,1,attendance,1,MIS_TICKET_1,,,,,11,1,goal은 누적 기준. 같은 mission_id의 행이 한 카드의 단계
+attend,event.updown.mission.attend.name,이벤트 출석,2,attendance,2,MIS_TICKET_1,,,,,11,1,
+attend,event.updown.mission.attend.name,이벤트 출석,3,attendance,3,MIS_TICKET_2,,,,,11,1,
+kill,event.updown.mission.kill.name,몬스터 처치,1,monster_kill,10,MIS_TICKET_1,,,,,12,1,
+kill,event.updown.mission.kill.name,몬스터 처치,2,monster_kill,30,MIS_TICKET_1,,,,,12,1,
+ticket,event.updown.mission.ticket.name,티켓 사용,1,ticket_use,10,MIS_TICKET_2,,,,,13,1,
+ticket,event.updown.mission.ticket.name,티켓 사용,2,ticket_use,30,MIS_TICKET_2,,,,,13,1,
+ticket,event.updown.mission.ticket.name,티켓 사용,3,ticket_use,60,MIS_TICKET_3,,,,,13,1,
+goldrush,event.updown.mission.goldrush.name,골드 러시 클리어,1,dungeon_clear_Gold,1,MIS_TICKET_2,,contents_tab,event.updown.mission.goldrush.unlock,메인 1-8 클리어 후 콘텐츠에서 해금,14,1,unlock_id가 있으면 잠김 (주사위 이벤트와 같은 값)
+goldrush,event.updown.mission.goldrush.name,골드 러시 클리어,2,dungeon_clear_Gold,3,MIS_TICKET_2,,contents_tab,event.updown.mission.goldrush.unlock,메인 1-8 클리어 후 콘텐츠에서 해금,14,1,

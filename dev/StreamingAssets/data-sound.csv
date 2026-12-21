@@ -72,3 +72,26 @@ new_content_reveal,Assets/_game/Sound/effect/skillActived.wav,10000,1
 new_content_move,Assets/_game/Sound/effect/jump_DM-CGS-47.wav,7000,1
 blake_qed,Assets/Epic Toon FX/Sound/etfx_explosion_minimagic2.wav,10000,1
 zombie_ground_hit,Assets/Polygon Arsenal/Sound/Wav/poly_shoot01.wav,10000,1
+treasure_dig,Assets/_game/Sound/effect/melee_attack.wav,7000,1
+treasure_crack,Assets/Polygon Arsenal/Sound/Wav/poly_shoot01.wav,6000,1
+treasure_bomb,Assets/Polygon Arsenal/Sound/Wav/poly_explosion_medium2.wav,8000,1
+treasure_gold,Assets/_game/Sound/effect/coin.mp3,10000,1
+treasure_gem,Assets/_game/Sound/effect/gem.mp3,10000,1
+treasure_item,Assets/_game/Sound/effect/002_reward_get.mp3,10000,1
+treasure_chest_found,Assets/_game/Sound/effect/skillActived.wav,10000,1
+treasure_charge,Assets/_game/Sound/effect/skill_charge.wav,8000,1
+treasure_up,Assets/_game/Sound/effect/congrat_DM-CGS-18.wav,10000,1
+treasure_keep,Assets/_game/Sound/effect/fail_DM-CGS-25.wav,8000,1
+treasure_chest_open,Assets/_game/Sound/effect/004_character_upgrade.mp3,10000,1
+treasure_door,Assets/_game/Sound/effect/jump_DM-CGS-47.wav,8000,1
+treasure_collected,Assets/_game/Sound/effect/tick_DM-CGS-20.wav,8000,1
+treasure_no_pick,Assets/_game/Sound/effect/fail_DM-CGS-25.wav,6000,1
+updown_pick,Assets/_game/Sound/effect/jump_DM-CGS-47.wav,8000,1
+updown_think,Assets/_game/Sound/effect/skill_charge.wav,6000,1
+updown_wrong,Assets/_game/Sound/effect/fail_DM-CGS-25.wav,6000,1
+updown_hit,Assets/_game/Sound/effect/congrat_DM-CGS-18.wav,10000,1
+updown_coin,Assets/_game/Sound/effect/coin.mp3,10000,1
+updown_last,Assets/_game/Sound/effect/skillActived.wav,10000,1
+updown_deal,Assets/_game/Sound/effect/tick_DM-CGS-20.wav,7000,1
+updown_tier_up,Assets/_game/Sound/effect/004_character_upgrade.mp3,10000,1
+updown_no_ticket,Assets/_game/Sound/effect/fail_DM-CGS-25.wav,6000,1

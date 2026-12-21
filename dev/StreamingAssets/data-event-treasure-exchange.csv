@@ -1,0 +1,4 @@
+item_id,name_key,name,token_cost,limit,reward_group,sort,use,note
+supply_box,event.treasure.item.supply_box.name,보급 상자,2,2,EX_SUPPLY_BOX,1,1,token_cost = 필요한 탐험 증표. 교환 유예 기간에도 교환 가능
+growth_box,event.treasure.item.growth_box.name,성장 상자,4,1,EX_GROWTH_BOX,2,1,
+hero_ticket,currency.link_contract_normal.name,영웅 소환권,6,1,EX_HERO_TICKET,3,1,
