@@ -60,6 +60,7 @@ summon_doll,Assets/_game/Prefabs/Doll.prefab,10000,30000,false,0,0,0,,,,1,0
 debuff_taunt,Assets/Polygon Arsenal/Prefabs/Combat/Curses & Debuffs/CurseMark/CurseMarkRed.prefab,7000,9990000,true,0,6000,0,,,,1,0
 projectile_shield,Assets/_game/Prefabs/Shield.prefab,10000,9990000,true,0,0,0,,,,1,0
 hit_bullet,Assets/Polygon Arsenal/Prefabs/Combat/Explosions/Sci-Fi/Bullet/BulletExplosionBlue.prefab,50000,10000,false,0,0,0,-90,,,1,0
+hit_bullet_yellow,Assets/Polygon Arsenal/Prefabs/Combat/Explosions/Sci-Fi/Bullet/BulletExplosionYellow.prefab,50000,10000,false,0,0,0,-90,,,1,0
 projectile_snake,Assets/GabrielAguiarProductions/UniqueProjectilesVol_2/Prefabs/Projectiles/vfx_Projectile_Trail01_Green 1.prefab,10000,10000,false,0,0,0,,,,1,0
 hit_snake,Assets/GabrielAguiarProductions/UniqueProjectilesVol_2/Prefabs/Hits/vfx_Hit_Trail01_Green.prefab,10000,10000,false,0,-5000,0,,,,1,0
 projectile_mad,Assets/GabrielAguiarProductions/UniqueProjectilesVol_2/Prefabs/Projectiles/vfx_Projectile_Trail01_Green 1.prefab,10000,10000,false,0,0,0,,,,1,0

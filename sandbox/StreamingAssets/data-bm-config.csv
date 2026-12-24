@@ -1,0 +1,7 @@
+key,value,note
+first_charge_products,c01|c02|c03|c04|c05|c06,첫 구매 혜택이 열리는 유료 캐시 충전 상품 uid (shop.csv). | 로 구분
+auto_popup_delay_ms,720,새 상품이 열린 뒤 로비에서 자동 팝업을 띄우기까지 기다리는 시간(밀리초)
+summary_max,4,스페셜 목록 '추가 보상 합계'에 모두 보여 줄 최대 종류 수. 넘으면 앞 3종 + '외 N종'
+urgent_seconds,3600,남은 시간이 이 초 이하이면 타이머를 강조
+train_heroes,,육성 출석팩에서 고를 수 있는 영웅 코드(data-ally code). | 로 구분. 비우면 data-ally 앞쪽 train_hero_count명
+train_hero_count,7,train_heroes를 비웠을 때 보여 줄 영웅 수

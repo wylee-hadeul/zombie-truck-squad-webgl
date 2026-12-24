@@ -25,3 +25,4 @@ CHAIN_KELVIN_RETURN,50000,,5000,,,,,,,,,,,,,,1,1,1,1,10500,2500,
 CHAIN_KELVIN_RETURN_A3,,,,,,,,,,,,,,,,,,,,,,,
 CHAIN_ZEN_CLONE,,,,5000,,,,,,,,,,,,,,,,,,,300000
 CHAIN_HS_TYPHOON,,,,,,,,,,50000,3000,,,,,,,,,,,,
+CHAIN_MARCUS_KNOCK,,,,,37000,6000,forward,0,,,,,,,,,,,,,,,

@@ -1,0 +1,8 @@
+day,type,target,name_key,name,note
+1,game_play,1,bm.train.mission.game_play,스테이지 도전,type: game_play(스테이지 도전) / monster_kill / hero_summon / hero_enhance / boss_kill / stage_clear(일반 스테이지 승리) / login_days(누적 접속 일수). 그날이 열린 뒤의 진행만 셈
+2,monster_kill,50,bm.train.mission.monster_kill,몬스터 처치,
+3,hero_summon,1,bm.train.mission.hero_summon,영웅 소환,
+4,hero_enhance,1,bm.train.mission.hero_enhance,영웅 강화,
+5,boss_kill,1,bm.train.mission.boss_kill,보스 처치,
+6,stage_clear,2,bm.train.mission.stage_clear,스테이지 클리어,
+7,login_days,7,bm.train.mission.login_days,누적 접속,7일 차에 도달하면 자동 완료
