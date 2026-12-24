@@ -690,7 +690,7 @@ CHAIN_MARCUS_KNOCK,SKILL_MARCUS_DISPERSE,2,EFF_KNOCKBACK,0,0,0,instant,AreaEnemy
 CHAIN_MARCUS_SAFETY,SKILL_MARCUS_DISPERSE,3,EFF_SHIELD,2000000,60000,0,instant,Self,none,0,10000,always,percent_atk,,defense,ENH_MARCUS_SAFETY,shield_basic,,1,Protest,0,0,0,,1,2,,,,
 CHAIN_MARCUS_MAX_DMG,SKILL_MARCUS_DISPERSE,1,EFF_DAMAGE,0,0,0,instant,AreaEnemy,circle,0,15000,always,percent_atk,,,ENH_MARCUS_MAXPOWER,,,1,Protest,0,0,0,,,,,,,
 CHAIN_MARCUS_MAX_KNOCK,SKILL_MARCUS_DISPERSE,2,EFF_KNOCKBACK,0,0,0,instant,AreaEnemy,circle,0,15000,always,,,,ENH_MARCUS_MAXPOWER,,,1,Protest,0,0,0,,,,,,,
-CHAIN_MARCUS_BASIC,SKILL_BASIC_MARCUS,1,EFF_PROJECTILE,1000000,0,0,instant,CurrentTarget,none,0,10000,always,percent_atk,executor_managed,projectile,,projectile_lightning_yellow,gun_fire,1,,0,0,0,,,,,,,
+CHAIN_MARCUS_BASIC,SKILL_BASIC_MARCUS,1,EFF_PROJECTILE,1000000,0,0,instant,CurrentTarget,none,0,10000,always,percent_atk,executor_managed,projectile,,projectile_lightning_yellow,marcus_fire,1,,0,0,0,,,,,,,
 CHAIN_MARCUS_BASIC_HIT,SKILL_BASIC_MARCUS,2,EFF_VFX_ONLY,0,0,0,on_projectile_hit,ImpactPoint,none,0,10000,always,,center_once,,,hit_bullet_yellow,,1,,0,0,0,,,,,,,
 CHAIN_MARCUS_CHORUS,SKILL_BASIC_MARCUS,1,EFF_PROJECTILE,-200000,0,0,instant,CurrentTarget,none,0,10000,always,,,projectile,ENH_MARCUS_CHORUS,,,1,Protest,0,0,0,,,,,,,
 CHAIN_MARCUS_LOUD,SKILL_BASIC_MARCUS,1,EFF_PROJECTILE,200000,0,0,instant,CurrentTarget,none,0,10000,always,,,projectile,ENH_MARCUS_LOUD,,,1,Protest,0,0,0,,,,,,,
