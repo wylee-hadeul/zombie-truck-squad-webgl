@@ -11,8 +11,8 @@ Runner,10,unit.Runner.breakthrough_10.desc,CHAIN_SC_005_L10.duration,,,,,,,,스�
 Runner,30,unit.Runner.breakthrough_30.desc,CHAIN_SC_001_L30.value,,,,,,,,보호막%(증분값)
 Runner,50,unit.Runner.breakthrough_50.desc,CHAIN_SC_005_L50.duration,,,,,,,,스턴 지속시간(초)
 Runner,999,unit.Runner.awakening.desc,CHAIN_SC_001.value+CHAIN_SC_001_AWK.value,CHAIN_SC_003.value,CHAIN_SC_001.duration,,,,,,보호막%(합산)/피해%/지속시간
-# Protest - SKILL_WIND_PUSH (강풍 밀어내기)
-Protest,0,unit.Protest.skill.desc,CHAIN_WP_002.params.damage_percent,,,,,,,,피해%
+# Protest - SKILL_MARCUS_DISPERSE (마커스 해산 명령, 기획 7045103)
+Protest,0,unit.Protest.skill.desc,CHAIN_MARCUS_DMG.value,,,,,,,,피해%(공격력)
 Protest,10,unit.Protest.breakthrough_10.desc,CHAIN_WP_002_L10.params.damage_percent,,,,,,,,피해% 추가 (증분값)
 Protest,30,unit.Protest.breakthrough_30.desc,CHAIN_WP_003_L30.value,CHAIN_WP_003_L30.duration,,,,,,슬로우%/지속시간
 Protest,50,unit.Protest.breakthrough_50.desc,CHAIN_WP_001_L50.params.area_increase,,,,,,,,범위 증가%

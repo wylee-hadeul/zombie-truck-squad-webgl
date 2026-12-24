@@ -1,0 +1,9 @@
+item_type,name_key,name,description_key,description,grant_type,note
+lumen,currency.lumen.name,루멘,currency.lumen.desc,,lumen,grant_type: 계정에 실제로 줄 게임 재화 id (GameManager.GiveGenericReward와 같은 id). 우편으로 갈 수 있는 id: quartz cash lumen energy link_contract_normal link_contract_special artifact_decoder enchantment_shard_red/blue/green shard_synchronizer_red/blue/green lumen_gatekey
+quartz,currency.quartz.name,보석,currency.quartz.desc,,quartz,기존 재화는 게임의 현지화 키를 그대로 쓴다
+energy,currency.energy.name,에너지,currency.energy.desc,,energy,
+hero_ticket,bm.item.hero_ticket.name,영웅 소환권,bm.item.hero_ticket.desc,영웅 소환에 쓰는 일반 링크 계약입니다.,link_contract_normal,기획서의 '영웅 소환권'. 표시 이름은 이 줄 하나로 통일
+part_ticket,bm.item.part_ticket.name,부품 소환권,bm.item.part_ticket.desc,부품 소환에 씁니다.,egacha_ticket,우편 지급이 안 되는 재화이므로 출석팩 추가 보상에는 쓰지 말 것 (구매 즉시 지급 상품에만)
+relic_ticket,bm.item.relic_ticket.name,해독기,bm.item.relic_ticket.desc,유물 소환에 씁니다.,artifact_decoder,기획서의 '삽'(유물 소환 재화)
+stone,bm.item.stone.name,돌파석,bm.item.stone.desc,영웅 강화에 씁니다.,enchantment_shard_red,[기획 확인] 기획서의 '돌파석'. 공용 돌파석은 사용처가 없는 재화라 임시로 붉은 강화석에 연결함
+reward_box,bm.item.reward_box.name,보상 상자,bm.item.reward_box.desc,특별 링크 계약을 담은 상자입니다.,link_contract_special,[기획 확인] 첫 구매 혜택의 '보상 상자'. 임시로 특별 링크 계약 1개에 연결함

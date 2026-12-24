@@ -38,6 +38,7 @@ melee_attack,Assets/_game/Sound/effect/melee_attack.wav,4000,1
 range_attack,Assets/_game/Sound/effect/range_attack.wav,4000,1
 gun_fire,Assets/Polygon Arsenal/Sound/Wav/poly_shoot_pistol.wav,10000,1
 snake_fire,Assets/Polygon Arsenal/Sound/Wav/poly_shoot_storm.wav,10000,1
+marcus_fire,Assets/Polygon Arsenal/Sound/Wav/poly_shoot_magic.wav,10000,1
 buff_sheild,Assets/_game/Sound/effect/shelid.mp3,10000,0
 runner_skill,Assets/_game/Sound/effect/Runner_sk.mp3,10000,1
 protest_skill,Assets/_game/Sound/effect/protest_sk.wav,10000,1

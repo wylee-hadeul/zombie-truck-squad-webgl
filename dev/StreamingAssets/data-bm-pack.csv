@@ -1,0 +1,6 @@
+pack_id,kind,name_key,name,price,reward_days,hours,prev_pack,stage,note
+first,first,bm.pack.first.name,첫 구매 혜택,0,1,0,,,kind: first(첫 구매 혜택) / attend(출석팩) / train(육성 출석팩). 보상은 data-bm-pack-day.csv. first는 1일 차 free 칸이 혜택 구성
+supply3,attend,bm.pack.supply3.name,3일 보급,30,3,168,,7,price: 캐시. hours: 열린 때부터 판매·수령이 끝날 때까지 시간 (168 = 1주). stage: 이 일반 스테이지 이상을 승리하고 로비로 돌아오면 열림
+week7,attend,bm.pack.week7.name,7일 출석팩,30,7,336,supply3,10,prev_pack을 구매했거나 기간이 끝났고 + stage 조건을 채우면 열림 (순서: 3일 보급 → 7일 → 14일)
+fort14,attend,bm.pack.fort14.name,14일 출석팩,30,14,720,week7,15,720 = 30일 (1개월)
+train7,train,bm.pack.train7.name,육성 출석팩,30,7,336,,12,다른 출석팩과 무관. stage 이상 승리 후 로비에서 열림. 일차별 임무는 data-bm-train-mission.csv
