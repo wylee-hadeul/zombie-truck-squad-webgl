@@ -1,14 +1,16 @@
 mission_id,use,mission_type,target_value,goal,description_key,progress_type,reward_type,reward_amount,guide_type,guide_target,note
 guide_001,1,stage_clear,1,1,guide.quest.stage_clear,state,gem,100,highlight,lobby_play,1-1 스테이지 클리어
-guide_002,1,hero_enhance,,1,guide.quest.hero_enhance,action,lumen,3300,open,hero,영웅 강화 1회
-guide_003,1,trait_enhance,,3,guide.quest.trait_enhance,action,lumen,3500,open,trait,특성 강화 3회
+guide_002,1,hero_enhance,,1,guide.quest.hero_enhance,action,lumen,3000,open,hero,영웅 강화 1회
+guide_003,1,trait_enhance,,1,guide.quest.trait_enhance,action,lumen,3500,open,trait,특성 강화 1회
 guide_004,1,stage_clear,2,1,guide.quest.stage_clear,state,gem,100,highlight,lobby_play,1-2 스테이지 클리어
-guide_005,1,stage_star_claim,,1,guide.quest.stage_star_claim,state,lumen,3700,open,stage_reward,별 보상 1회 받기
+guide_005,1,stage_star_claim,,1,guide.quest.stage_star_claim,state,lumen,150,open,stage_reward,별 보상 1회 받기
 guide_006,1,hero_enhance,,3,guide.quest.hero_enhance,action,lumen,4000,open,hero,영웅 강화 3회
 guide_007,1,stage_clear,3,1,guide.quest.stage_clear,state,link_contract_normal,10,highlight,lobby_play,1-3 스테이지 클리어
-guide_008,1,hero_summon,,10,guide.quest.hero_summon,action,lumen,4300,open,hero_summon,영웅 소환 10회
-guide_009,1,hero_enhance,,3,guide.quest.hero_enhance,action,lumen,4700,open,hero,영웅 강화 3회
+guide_008,1,hero_summon,,10,guide.quest.hero_summon,action,lumen,300,open,hero_summon,영웅 소환 10회
+guide_009,1,hero_enhance,,3,guide.quest.hero_enhance,action,lumen,4500,open,hero,영웅 강화 3회
 guide_010,1,stage_clear,4,1,guide.quest.stage_clear,state,artifact_decoder,10,highlight,lobby_play,1-4 스테이지 클리어
-guide_011,1,artifact_summon,,10,guide.quest.artifact_summon,action,lumen,5000,open,artifact_summon,유물 소환 10회
-guide_012,1,hero_enhance,,3,guide.quest.hero_enhance,action,lumen,5300,open,hero,영웅 강화 3회
+guide_011,1,artifact_summon,,10,guide.quest.artifact_summon,action,lumen,500,open,artifact_summon,유물 소환 10회
+guide_012,1,hero_enhance,,3,guide.quest.hero_enhance,action,lumen,5000,open,hero,영웅 강화 3회
 guide_013,1,stage_clear,5,1,guide.quest.stage_clear,state,gem,100,highlight,lobby_play,1-5 스테이지 클리어
+guide_014,1,quick_patrol,,1,guide.quest.quick_patrol,action,mod_kit,50,open,auto_patrol,쾌속 순찰 1회 (보상 키트 50 = 차량 Lv2 비용)
+guide_015,1,truck_levelup,,1,guide.quest.truck_levelup,action,growth_ampul,50,open,vehicle,차량 레벨업 1회 (보상 앰플 50 = 영웅 Lv2 비용)

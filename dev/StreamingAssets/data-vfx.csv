@@ -9,6 +9,8 @@ hit_critical,Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Impacts/CFXR Hit
 instant_life_enchant,Assets/Polygon Arsenal/Prefabs/Combat/Enchant/LifeEnchant 1.prefab,7000,10000,false,0,0,0,45,,,1,0
 instant_nova_red,Assets/Polygon Arsenal/Prefabs/Combat/Nova/LightningNova/LightningNovaRed 1.prefab,10000,10000,true,0,0,0,45,,,1,0
 instant_nova_lightning,Assets/Polygon Arsenal/Prefabs/Combat/Nova/LightningWave/LightningWaveBlue 1.prefab,10000,10000,false,0,0,0,45,,,1,0
+marcus_chorus_hit,Assets/Polygon Arsenal/Prefabs/Combat/Nova/LightningWave/LightningWaveBlue 1.prefab,5000,10000,false,0,0,0,45,,,1,0
+marcus_chorus_hit_loud,Assets/Polygon Arsenal/Prefabs/Combat/Nova/LightningWave/LightningWaveBlue 1.prefab,7500,10000,false,0,0,0,45,,,1,0
 instant_explosion_fireball_blue,Assets/Polygon Arsenal/Prefabs/Combat/Explosions/Magic/Fireball/FireballExplosionBlue.prefab,10000,10000,true,0,0,0,-90,,,1,0
 instant_explosion_proton_purple,Assets/GabrielAguiarProductions/UniqueProjectilesVol_2/Prefabs/Hits/vfx_Hit_WaterBall01_Red.prefab,10000,10000,false,0,0,0,,,,1,0
 instant_explosion_rocket_red,Assets/Polygon Arsenal/Prefabs/Combat/Explosions/Sci-Fi/Rocket/RocketExplosionRed.prefab,10000,10000,false,0,0,0,-90,,,1,0
