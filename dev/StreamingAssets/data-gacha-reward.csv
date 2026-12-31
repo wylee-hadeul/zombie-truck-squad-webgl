@@ -21,6 +21,6 @@ hero,rare,enchantment_shard_red,,50,1,
 hero,rare,enchantment_shard_green,,50,1,
 hero,rare,blueprint_weapon,,50,1,
 hero,rare,blueprint_body,,50,1,
-hero,normal,gold,,10000,1,1
-hero,normal,growth_ampul,,300,1,1
-hero,normal,mod_kit,,200,1,1
+hero,normal,gold,,10000,1,12
+hero,normal,growth_ampul,,500,1,12
+hero,normal,mod_kit,,500,1,12
